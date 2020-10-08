@@ -133,3 +133,10 @@ https://github.com/nnstreamer/nnstreamer/issues/2753
 - Swipe up, down, left, and right recognition success
 - Command mapping for each gesture
 ```
+
+### 2020.10.08 진행상황
+```sh
+프로젝트 개선방안에 대해 회의를 진행중. 
+백그라운드 실행을 위한 방법 모색중.
+디테일한 제어를 위해 오픈소스 라이브러리 분석중
+```
